@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nurturing Atelier | Pet Profiles</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-dim": "#005b6c",
+                    "surface-variant": "#bce9ff",
+                    "error-dim": "#70030f",
+                    "surface-bright": "#f3faff",
+                    "secondary-fixed-dim": "#cbebc3",
+                    "secondary-fixed": "#d9fad1",
+                    "on-primary-fixed": "#003c48",
+                    "on-primary-container": "#00515f",
+                    "secondary": "#4a6646",
+                    "on-secondary": "#eaffe3",
+                    "tertiary-container": "#ffab69",
+                    "surface-dim": "#a9e2fd",
+                    "primary-fixed-dim": "#7fd2e9",
+                    "on-primary": "#effbff",
+                    "surface-container-high": "#cbedff",
+                    "outline-variant": "#87b9d0",
+                    "outline": "#508196",
+                    "on-tertiary-fixed": "#3e1d00",
+                    "surface-container-low": "#e6f6ff",
+                    "tertiary": "#8f4f14",
+                    "inverse-primary": "#8de1f7",
+                    "surface-tint": "#00687b",
+                    "on-error": "#fff7f6",
+                    "on-error-container": "#65000b",
+                    "primary-container": "#8de1f7",
+                    "background": "#f3faff",
+                    "primary": "#00687b",
+                    "surface-container-highest": "#bce9ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#003748",
+                    "primary-fixed": "#8de1f7",
+                    "on-secondary-fixed": "#334e31",
+                    "error-container": "#f56965",
+                    "on-background": "#003748",
+                    "on-tertiary-fixed-variant": "#6a3500",
+                    "on-tertiary": "#fff7f4",
+                    "on-tertiary-container": "#5d2e00",
+                    "inverse-on-surface": "#87a1ad",
+                    "secondary-container": "#d9fad1",
+                    "on-secondary-container": "#456142",
+                    "on-primary-fixed-variant": "#005b6b",
+                    "inverse-surface": "#001018",
+                    "tertiary-dim": "#804307",
+                    "tertiary-fixed-dim": "#ef9e5d",
+                    "surface": "#f3faff",
+                    "error": "#ac3434",
+                    "secondary-dim": "#3e5a3b",
+                    "tertiary-fixed": "#ffab69",
+                    "surface-container": "#d9f2ff",
+                    "on-secondary-fixed-variant": "#4f6c4b",
+                    "on-surface-variant": "#32657a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .asymmetric-card {
+            border-top-left-radius: 3rem;
+            border-bottom-right-radius: 3rem;
+            border-top-right-radius: 1rem;
+            border-bottom-left-radius: 1rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full flex justify-between items-center px-6 h-16 bg-[#f3faff] dark:bg-slate-950 backdrop-blur-xl bg-opacity-80 tonal-shift">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Professional studio portrait of a friendly male user with soft natural lighting and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmJ2yAh4siLdzglp6A-ALBAa2uRh12Q2N-9Doz8Fsoda2V_8yCZlb5FndAOZESoHLVnBIIIMGPIKICtOXW-7Wpu19mLbMF8Vlpm224YfBEE9cE0Bv6F6HGO8byyxlgjDTmWpjAT_EJh5ifgP27QvcGgE52jgT5ggePzh_9ZB8vzBlvhy0QMjuys_2FnNYhuH_AC58sV5ifK6OUlEh2ry2OrXeAiiUo0lsiHKysr83OkiBsn6u4QecURXCEndZnoIFYJwT3LBdKXorM"/>
+</div>
+<h1 class="text-xl font-extrabold text-[#003748] dark:text-slate-100 font-headline tracking-tight">Nurturing Atelier</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#003748]/60 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Hero Section / Header -->
+<section class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-2">
+<span class="font-label text-[11px] uppercase tracking-widest text-primary font-bold">Your Companion Circle</span>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-surface tracking-tight leading-tight">
+                    The Pack <br/><span class="text-primary-dim">of Atelier.</span>
+</h2>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-dim text-on-primary px-8 py-4 rounded-full font-bold flex items-center gap-2 shadow-lg shadow-primary/10 hover:opacity-90 transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                Add New Pet
+            </button>
+</section>
+<!-- Bento Grid of Pets -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Pet Card 1: Luna -->
+<div class="bg-surface-container-lowest asymmetric-card p-2 flex flex-col group transition-transform hover:-translate-y-1">
+<div class="asymmetric-card overflow-hidden h-64 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close-up portrait of a golden retriever puppy looking curiously at the camera in a soft sunlit interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB03x07KCrLeYmiFwS20tCnr4Vd2JRiVrqHzOLgE93LgzyFFwErMdE-L1yPAXirdSk7WmeScwCSY8MERSGRpl84v0h9csqcTa_w5FC2ZrZM_EbfBQXmfI9J43KZSJMc2LxscZOCQwgxN3OH2vepMDgsK3f7aOgrFwbFtcTZA5Tz2i_xBBUHVyI2GsiXIO_bbQ-z5WeXGlq6T8zPgaJAlqJFY2_QTaMYxDVFR2NyWNb9NYUN4N_CLIl__0Gg6c9JgMXoAFTfrapa3o8h"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter text-primary">
+                        DOG
+                    </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-2xl font-headline font-bold text-on-surface">Luna</h3>
+<p class="text-sm text-on-surface/60 font-medium">Golden Retriever • 2 Years</p>
+</div>
+<button class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-3 text-sm text-on-surface/70">
+<span class="material-symbols-outlined text-primary scale-90" data-icon="favorite">favorite</span>
+<span>Vaccinated: Up to date</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-on-surface/70">
+<span class="material-symbols-outlined text-primary scale-90" data-icon="fitness_center">fitness_center</span>
+<span>Weight: 24.5 kg</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pet Card 2: Oliver -->
+<div class="bg-surface-container-lowest asymmetric-card p-2 flex flex-col group transition-transform hover:-translate-y-1">
+<div class="asymmetric-card overflow-hidden h-64 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Elegant grey ginger tabby cat sitting on a plush velvet cushion with soft bokeh lighting in a modern home" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEV0pEV-gbRnRIwFy9OErVMs2VvtF-_5geEza9PppfyRwY6d-D6LqaiizcNdejgCci3Ju58JsexEfCex1IcaixTpikV6Lyv3aVJ0zNQnkC0aJd0x7ad9GCSCXZ16dKMSsOCichLhj--aqBrulu0r4wazV0gs5_OT4-V794-weW_HDBG017D8Hd2f3-epYILIINwlRl2inMfn-oYF9RxymxbxQ1pLYfo7VYDqdDe2lf3g2cYhzLHxa7N82NNvFROClYjelWIkvpMubW"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter text-secondary">
+                        CAT
+                    </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-2xl font-headline font-bold text-on-surface">Oliver</h3>
+<p class="text-sm text-on-surface/60 font-medium">Tabby • 5 Years</p>
+</div>
+<button class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-3 text-sm text-on-surface/70">
+<span class="material-symbols-outlined text-error scale-90" data-icon="medical_services">medical_services</span>
+<span>Checkup due: Oct 12</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-on-surface/70">
+<span class="material-symbols-outlined text-primary scale-90" data-icon="medication">medication</span>
+<span>Daily: Flevo 5mg</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Add Placeholder Card -->
+<div class="border-2 border-dashed border-outline-variant/30 asymmetric-card flex flex-col items-center justify-center p-12 text-center group cursor-pointer hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="pets">pets</span>
+</div>
+<h4 class="font-headline font-bold text-on-surface">Expand the Family</h4>
+<p class="text-sm text-on-surface/50 mt-2">New companion details only take a minute to set up.</p>
+</div>
+</div>
+<!-- Secondary Info Area - Asymmetric Layout -->
+<section class="mt-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 order-2 lg:order-1">
+<div class="relative">
+<div class="asymmetric-card overflow-hidden h-[400px]">
+<img class="w-full h-full object-cover" data-alt="Close up of human hand gently petting a small dog's head, high-end editorial photography with soft cinematic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClj_y4F8apJ_nHelEwLubTfquEnMyYYV_NCA8PmCNpzPqlNZWzp-RhCf5fQOaOWpR-mCfX09_ibUb66AlgR3xS98IxNaR3AIxUDxFeZKlV8LBeSMaeod3dXuZB4Txt8ZR8yPWnnx1yobAY4qYtOJpWVsfSt0qxMVZuK7p-7y0nCWp3I8mMTCC4G68PLTzRDhoiU0Wp4gttjMqxATHRJ2BsC6oaXQ-G4QaRhghQmTjHMnRWxhVfqw_yTrv0hQAFhscctRuJfzq5xs1j"/>
+</div>
+<!-- Overlapping Float Item -->
+<div class="absolute -bottom-6 -right-6 bg-secondary text-on-secondary p-6 rounded-xl shadow-2xl max-w-xs backdrop-blur-lg">
+<span class="material-symbols-outlined text-3xl mb-2" data-icon="verified_user">verified_user</span>
+<h5 class="font-headline font-bold text-lg leading-tight">Atelier Certified Care</h5>
+<p class="text-sm opacity-80 mt-2">All profiles are compatible with our partner clinics for seamless medical history sharing.</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+<h2 class="text-3xl font-headline font-bold text-on-surface leading-tight">Health Registry &amp; Maintenance</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">Keep your pet's life organized in one curated digital space. From vaccination schedules to specialized dietary needs, our management tools ensure you never miss a beat in their care journey.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-6 bg-surface-container-low rounded-lg flex items-start gap-4">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="history">history</span>
+</div>
+<div>
+<p class="font-bold">Medical History</p>
+<p class="text-xs text-on-surface/60 mt-1">Full record of all past treatments and prescriptions.</p>
+</div>
+</div>
+<div class="p-6 bg-surface-container-low rounded-lg flex items-start gap-4">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="restaurant">restaurant</span>
+</div>
+<div>
+<p class="font-bold">Dietary Plans</p>
+<p class="text-xs text-on-surface/60 mt-1">Manage allergies and nutritional schedules.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#f3faff]/90 dark:bg-slate-950/90 backdrop-blur-2xl shadow-[0_-4px_24px_rgba(0,55,72,0.06)] z-50">
+<a class="flex flex-col items-center justify-center text-[#003748]/50 p-3 hover:bg-[#e6f6ff] dark:hover:bg-slate-800 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label font-semibold text-[11px] uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#003748]/50 p-3 hover:bg-[#e6f6ff] dark:hover:bg-slate-800 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-label font-semibold text-[11px] uppercase tracking-wider mt-1">Discover</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#003748]/50 p-3 hover:bg-[#e6f6ff] dark:hover:bg-slate-800 rounded-full transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label font-semibold text-[11px] uppercase tracking-wider mt-1">Bookings</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#3891A6] text-white rounded-full p-3 transition-all duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label font-semibold text-[11px] uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

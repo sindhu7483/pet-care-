@@ -1,0 +1,83 @@
+1. SYSTEM OVERVIEW
+The Pet Care Service System is an application designed to connect pet owners with service providers such as pet sitters, dog walkers, and groomers. The system allows users to book, manage, and track pet care services online.
+
+2. USER ROLES
+- Admin
+- Pet Owner (Customer)
+- Service Provider (Caretaker)
+
+3. FUNCTIONAL REQUIREMENTS
+3.1 USER REGISTRATION & LOGIN
+- Users can register using email/phone
+- Secure login/logout functionality
+- Password reset option
+
+3.2 PET OWNER FEATURES
+- Create and manage profile
+- Add pet details (name, age, type, health info)
+- Browse available services
+- Book services (pet sitting, walking, grooming)
+- View booking history
+- Make online payments
+- Rate and review service providers
+
+3.3 SERVICE PROVIDER FEATURES
+- Register and create profile
+- Add services offered with pricing
+- Accept/reject booking requests
+- Update availability
+- View earnings and booking history
+
+3.4 ADMIN FEATURES
+- Manage users (owners & providers)
+- Approve/reject service providers
+- Monitor bookings
+- Handle complaints and support
+- Manage payments and reports
+
+3.5 BOOKING SYSTEM
+- Select service type, date, and time
+- Assign provider based on availability
+- Booking confirmation notification
+
+3.6 PAYMENT SYSTEM
+- Online payment integration
+- Payment history tracking
+- Invoice generation
+
+3.7 NOTIFICATIONS
+- Booking confirmation alerts
+- Payment notifications
+- Reminders for upcoming services
+
+3.8 REVIEW & RATING
+- Customers can rate providers (1–5 stars)
+- Write feedback
+
+4. NON-FUNCTIONAL REQUIREMENTS
+- User-friendly interface
+- Secure data handling
+- Fast performance
+- Mobile responsive design
+- System availability 24/7
+
+5. DATABASE REQUIREMENTS
+Tables:
+- Users (id, name, email, password, role)
+- Pets (id, owner_id, name, type, age, health_info)
+- Services (id, provider_id, service_name, price)
+- Bookings (id, user_id, service_id, date, status)
+- Payments (id, booking_id, amount, status)
+- Reviews (id, user_id, provider_id, rating, comment)
+
+6. TECHNOLOGY STACK (SUGGESTED)
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python (Django/Flask)
+- Database: MySQL / SQLite
+- Tools: VS Code, Git
+
+7. FUTURE ENHANCEMENTS
+- GPS tracking for pet walking
+- AI-based pet health suggestions
+- Mobile app version
+- Chat system between owner & provider

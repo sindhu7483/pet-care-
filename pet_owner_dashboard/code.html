@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nurturing Atelier - Pet Owner Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-dim": "#005b6c",
+                    "surface-variant": "#bce9ff",
+                    "error-dim": "#70030f",
+                    "surface-bright": "#f3faff",
+                    "secondary-fixed-dim": "#cbebc3",
+                    "secondary-fixed": "#d9fad1",
+                    "on-primary-fixed": "#003c48",
+                    "on-primary-container": "#00515f",
+                    "secondary": "#4a6646",
+                    "on-secondary": "#eaffe3",
+                    "tertiary-container": "#ffab69",
+                    "surface-dim": "#a9e2fd",
+                    "primary-fixed-dim": "#7fd2e9",
+                    "on-primary": "#effbff",
+                    "surface-container-high": "#cbedff",
+                    "outline-variant": "#87b9d0",
+                    "outline": "#508196",
+                    "on-tertiary-fixed": "#3e1d00",
+                    "surface-container-low": "#e6f6ff",
+                    "tertiary": "#8f4f14",
+                    "inverse-primary": "#8de1f7",
+                    "surface-tint": "#00687b",
+                    "on-error": "#fff7f6",
+                    "on-error-container": "#65000b",
+                    "primary-container": "#8de1f7",
+                    "background": "#f3faff",
+                    "primary": "#00687b",
+                    "surface-container-highest": "#bce9ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#003748",
+                    "primary-fixed": "#8de1f7",
+                    "on-secondary-fixed": "#334e31",
+                    "error-container": "#f56965",
+                    "on-background": "#003748",
+                    "on-tertiary-fixed-variant": "#6a3500",
+                    "on-tertiary": "#fff7f4",
+                    "on-tertiary-container": "#5d2e00",
+                    "inverse-on-surface": "#87a1ad",
+                    "secondary-container": "#d9fad1",
+                    "on-secondary-container": "#456142",
+                    "on-primary-fixed-variant": "#005b6b",
+                    "inverse-surface": "#001018",
+                    "tertiary-dim": "#804307",
+                    "tertiary-fixed-dim": "#ef9e5d",
+                    "surface": "#f3faff",
+                    "error": "#ac3434",
+                    "secondary-dim": "#3e5a3b",
+                    "tertiary-fixed": "#ffab69",
+                    "surface-container": "#d9f2ff",
+                    "on-secondary-fixed-variant": "#4f6c4b",
+                    "on-surface-variant": "#32657a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .asymmetric-card {
+            border-top-left-radius: 3rem;
+            border-bottom-right-radius: 3rem;
+            border-top-right-radius: 1rem;
+            border-bottom-left-radius: 1rem;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #f3faff;
+            color: #003748;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full h-16 flex justify-between items-center px-6 bg-[#f3faff] dark:bg-slate-950 backdrop-blur-xl bg-opacity-80 no-border tonal-shift bg-[#e6f6ff] dark:bg-slate-900">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container flex items-center justify-center">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="Close up portrait of a friendly man with a kind smile, clean professional look, soft natural indoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfnZQ8dyIfXANuJeUZ4Q-_DLh6T58vhWqoAXXJy1UldqNHNJtUp74mvLzETooWNQZwB6MoZgkcRSUI6HjuKawMx6Q4qPSP4ZBBfF8NFhJHeHKMHQMltMf-WgqF_W9BxB4E1a9VC3iGpXesKR_7qrrvJDRuYWdruaUKzxC95FYa2214Em1N0lAhJvTIr5ToDs0yWu3N_s1Caql_MlnjxWRCIBMwqieNR1eLUmG0efXyZs2fOfXgh6buFk6dbtbVTtSQp06DMG-Egytx"/>
+</div>
+<span class="text-xl font-extrabold text-[#003748] dark:text-slate-100 font-headline tracking-tight">Nurturing Atelier</span>
+</div>
+<button class="text-[#3891A6] dark:text-[#3891A6] hover:opacity-80 transition-opacity scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto space-y-12">
+<!-- Greeting & Hero Section -->
+<section class="relative overflow-hidden p-8 rounded-xl bg-surface-container-lowest">
+<div class="grid md:grid-cols-2 gap-8 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container text-[11px] font-bold uppercase tracking-wider mb-4">Dashboard</span>
+<h1 class="text-4xl md:text-5xl font-extrabold text-on-surface mb-4 leading-tight tracking-tight">
+                        Morning, <br/><span class="text-primary">Christopher.</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-md">Your furry family is in great hands. You have 2 bookings scheduled for this week.</p>
+</div>
+<div class="relative">
+<div class="asymmetric-card overflow-hidden h-64 md:h-80 shadow-xl shadow-primary/10">
+<img alt="Happy Golden Retriever" class="w-full h-full object-cover" data-alt="Happy Golden Retriever sitting in a sun-drenched modern living room, looking toward the camera with a playful expression, warm lifestyle photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAyauwZKzRSyjb0ljMq6LutHMg55cBs0zwbQWVhtMJ7MHqYqchpoCCQVzKCx5WAdBVy92fL8tDCRhVgRyjX2Gnl41ONUeFpadm36YhELAU_10uaXzO3OvN_PORHCXLHR2JhB0NjoKDSr8i_u_AvIwzfYMYyLYPJVx5Hj7jNh_r26d1SBzn6BjsM0JRRxhX60tDy81j4cq5RnDela5VmN17MTMUiykmN_472CbnRiRSO4fkCXdPIzyH4fieXcEuyji6qOZ4292DveuX"/>
+</div>
+<!-- Overlapping Chip -->
+<div class="absolute -bottom-4 -left-4 bg-surface-container-highest p-4 rounded-lg shadow-lg flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-primary">Pet Status</p>
+<p class="text-sm font-semibold">Bailey is napping</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Actions & Categories Bento -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Quick Actions -->
+<div class="md:col-span-1 space-y-6">
+<h2 class="text-xl font-bold tracking-tight px-2">Quick Actions</h2>
+<div class="bg-surface-container-low p-6 rounded-xl space-y-4">
+<button class="w-full flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg hover:bg-primary-container transition-colors group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="add_circle">add_circle</span>
+<span class="font-semibold">Add a Pet</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg hover:bg-primary-container transition-colors group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="medical_services">medical_services</span>
+<span class="font-semibold">Upload Records</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<!-- Pet Profile Teaser -->
+<div class="bg-primary p-6 rounded-xl text-white relative overflow-hidden">
+<div class="z-10 relative">
+<h3 class="font-bold text-lg mb-1">Health Update</h3>
+<p class="text-primary-container text-sm leading-relaxed mb-4">Luna's vaccination is due in 12 days. Would you like to schedule it?</p>
+<button class="bg-tertiary text-white px-6 py-2 rounded-full font-bold text-sm hover:opacity-90 transition-opacity">Schedule Now</button>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-8xl opacity-10 rotate-12" data-icon="vaccines">vaccines</span>
+</div>
+</div>
+<!-- Service Categories -->
+<div class="md:col-span-2 space-y-6">
+<div class="flex justify-between items-center px-2">
+<h2 class="text-xl font-bold tracking-tight">Our Services</h2>
+<a class="text-primary font-bold text-sm flex items-center gap-1" href="#">View All <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Dog Walking -->
+<div class="bg-surface-container-highest p-6 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="pets">pets</span>
+</div>
+<h3 class="font-bold text-lg mb-1">Dog Walking</h3>
+<p class="text-xs text-on-surface-variant">Daily exercise for your active companion</p>
+</div>
+<!-- Pet Sitting -->
+<div class="bg-secondary-container p-6 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="home_health">home_health</span>
+</div>
+<h3 class="font-bold text-lg mb-1 text-on-secondary-container">Pet Sitting</h3>
+<p class="text-xs text-on-secondary-container/70">Reliable care in your home environment</p>
+</div>
+<!-- Grooming -->
+<div class="bg-tertiary-fixed p-6 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="content_cut">content_cut</span>
+</div>
+<h3 class="font-bold text-lg mb-1 text-on-tertiary-container">Grooming</h3>
+<p class="text-xs text-on-tertiary-container/70">Luxury pampering and hygiene</p>
+</div>
+<!-- Training -->
+<div class="bg-surface-container-low p-6 rounded-xl hover:shadow-lg transition-all cursor-pointer group">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary-dim text-3xl" data-icon="school">school</span>
+</div>
+<h3 class="font-bold text-lg mb-1">Training</h3>
+<p class="text-xs text-on-surface-variant">Positive reinforcement programs</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Bookings Section -->
+<section class="space-y-6">
+<h2 class="text-xl font-bold tracking-tight px-2">Upcoming Bookings</h2>
+<div class="space-y-4">
+<!-- Booking Card 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex flex-wrap md:flex-nowrap items-center gap-6 group hover:bg-surface-container transition-colors">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Beagle Pet Photo" class="w-full h-full object-cover" data-alt="Close up of a cute Beagle dog's face with big brown eyes, looking hopeful, soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGLEbF_rTGVIF07dHozrzh0EQiRq_ywEc_GPwAoJBmVCU-LIC0pIr2cZWP6i8-u5_Y_ossG6U84SEBeyOuEHZgbaa6zRPtiSp-FsoT9M4VGIrAVGEZ4uyChp7OEBp4RC5LZ-L_rMTr8bYr7gCY3G7YOraiR5JehB7hBdAL60xXaqR9zcw7mw_q3O37TPSXo2SUxuDTKSr9D24gRSbyHQN_KHXld5NuPd-JxivlAg-vDGN39TRmmV8RizZdO2zSy80mY_eMhRqpEuDr"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">60 Min Walk</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-sm font-semibold">Today, 2:30 PM</span>
+</div>
+<h4 class="font-bold text-xl">Walk with Bailey</h4>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex items-center gap-1.5">
+<img alt="Walker" class="w-6 h-6 rounded-full object-cover border border-white" data-alt="Professional pet walker smiling at camera, outdoor setting with soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn6VtTKctXEj4Y-eLD50fOrHK_JEcAWeWdbpes0UQCo8jPYhOc1TEQWLz26sSEVbeqt89Pf1AFJCI9tyhXxiU-4_LzZJU27NsjDQBmmrcatz6prYByCXKxECKyzigEXJvTkq2WByQgYmF3IPhqW2Kk45RvJKTqUUpLLRuRyLu1y1ZzflaJAbkqKyoFGR7h5HVlMorznDe_LH6nPPv5zGKp6lzLuNXjKkePkS2B1l0_smaIiWL7sfLswSC0EH6sM8gZ6Az8zrxnWDLC"/>
+<span class="text-sm text-on-surface-variant">Walker: Sarah J.</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto">
+<button class="flex-grow md:flex-grow-0 px-6 py-2.5 rounded-full border-2 border-outline-variant text-sm font-bold hover:bg-surface-container-low transition-colors">Reschedule</button>
+<button class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</div>
+<!-- Booking Card 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex flex-wrap md:flex-nowrap items-center gap-6 group hover:bg-surface-container transition-colors">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Grey Cat Photo" class="w-full h-full object-cover" data-alt="Beautiful grey shorthair cat sitting elegantly on a soft rug, cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUhDYk00Vz-8Enc6qCvAil5Eenq_K49H3Z12Sjm1_bFnUans5iGqedAmT1La9DIHly_dRLkoNR62eSrfyWmzuPJAn7X-kT6Nhm3LtN58wPflW3JXxmR66Gt8pGi99el-kGlTihLEZujHkXFvodxZJamp0CTS0DF-3R3lRwATPE5uqwA7CZqGutRPm-uJellbRwwm6wn7q_g30NBXR0az-1WiM09Y3id1ozaxiKq7xAJSvEXP6S3t7pLgv08lRC7HDLFmLE2-j29v38"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary">Grooming Session</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-sm font-semibold">Thu, Oct 12 • 10:00 AM</span>
+</div>
+<h4 class="font-bold text-xl">Luna's Full Grooming</h4>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-sm" data-icon="location_on">location_on</span>
+<span class="text-sm text-on-surface-variant">The Downtown Atelier</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto">
+<button class="flex-grow md:flex-grow-0 px-6 py-2.5 rounded-full border-2 border-outline-variant text-sm font-bold hover:bg-surface-container-low transition-colors">Reschedule</button>
+<button class="p-2.5 rounded-full bg-surface-container-high text-primary hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#f3faff]/90 dark:bg-slate-950/90 backdrop-blur-2xl rounded-t-[3rem] z-50 shadow-[0_-4px_24px_rgba(0,55,72,0.06)] no-border tonal-shift">
+<a class="flex flex-col items-center justify-center bg-[#3891A6] text-white rounded-full p-3 transition-all duration-300 Active: scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Manrope'] font-semibold text-[11px] uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#003748]/50 p-3 hover:bg-[#e6f6ff] dark:hover:bg-slate-800 rounded-full" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-['Manrope'] font-semibold text-[11px] uppercase tracking-wider">Discover</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#003748]/50 p-3 hover:bg-[#e6f6ff] dark:hover:bg-slate-800 rounded-full" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Manrope'] font-semibold text-[11px] uppercase tracking-wider">Bookings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#003748]/50 p-3 hover:bg-[#e6f6ff] dark:hover:bg-slate-800 rounded-full" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] font-semibold text-[11px] uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>
